@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="blkLightTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#d6d6d6"/>
+    </linearGradient>
+    <linearGradient id="blkLightL" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#dcdcdc"/>
+      <stop offset="100%" stop-color="#a8a8a8"/>
+    </linearGradient>
+    <linearGradient id="blkLightR" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#b5b5b5"/>
+      <stop offset="100%" stop-color="#7d7d7d"/>
+    </linearGradient>
+    <linearGradient id="blkOrgTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff176"/>
+      <stop offset="100%" stop-color="#ff9800"/>
+    </linearGradient>
+    <linearGradient id="blkOrgL" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffa726"/>
+      <stop offset="100%" stop-color="#e65100"/>
+    </linearGradient>
+    <linearGradient id="blkOrgR" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ef6c00"/>
+      <stop offset="100%" stop-color="#b24000"/>
+    </linearGradient>
+  </defs>
+
+  <polygon points="8,36 32,24 56,36 32,48" fill="#000000" opacity="0.16"/>
+
+  <!-- Left-Back Isometric Component Block (White/Grey) -->
+  <polygon points="8,27 24,35 24,44 8,36" fill="url(#blkLightL)" stroke="#1a1a1a" stroke-width="1.2" stroke-linejoin="round"/>
+  <polygon points="24,35 34,30 34,39 24,44" fill="url(#blkLightR)" stroke="#1a1a1a" stroke-width="1.2" stroke-linejoin="round"/>
+  <polygon points="18,22 34,30 24,35 8,27" fill="url(#blkLightTop)" stroke="#1a1a1a" stroke-width="1.2" stroke-linejoin="round"/>
+
+  <!-- Interlocking Golden Bus Bridge (Flush between both blocks) -->
+  <polygon points="27,32.5 37,27.5 41,29.5 31,34.5" fill="#fff176" stroke="#1a1a1a" stroke-width="1.05" stroke-linejoin="round"/>
+  <polygon points="27,32.5 31,34.5 31,39 27,37" fill="#fbc02d" stroke="#1a1a1a" stroke-width="1.05" stroke-linejoin="round"/>
+
+  <!-- Right-Front Isometric Component Block (Haiku Yellow-Orange) -->
+  <polygon points="30,27 46,35 46,44 30,36" fill="url(#blkOrgL)" stroke="#1a1a1a" stroke-width="1.2" stroke-linejoin="round"/>
+  <polygon points="46,35 56,30 56,39 46,44" fill="url(#blkOrgR)" stroke="#1a1a1a" stroke-width="1.2" stroke-linejoin="round"/>
+  <polygon points="40,22 56,30 46,35 30,27" fill="url(#blkOrgTop)" stroke="#1a1a1a" stroke-width="1.2" stroke-linejoin="round"/>
+
+  <!-- Crisp Bidirectional Compatibility Arrow Above -->
+  <path d="M22,17 L32,12 L42,17" fill="none" stroke="#1a1a1a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M22,17 L32,12 L42,17" fill="none" stroke="#ffca28" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <polygon points="19,18.5 24,14.5 24.5,19.2" fill="#ff9800" stroke="#1a1a1a" stroke-width="0.9" stroke-linejoin="round"/>
+  <polygon points="45,18.5 40,14.5 39.5,19.2" fill="#ff9800" stroke="#1a1a1a" stroke-width="0.9" stroke-linejoin="round"/>
+</svg>

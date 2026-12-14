@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="shroudTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#dcdcdc"/>
+    </linearGradient>
+    <linearGradient id="shroudFront" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f2f2f2"/>
+      <stop offset="100%" stop-color="#bdbdbd"/>
+    </linearGradient>
+    <linearGradient id="bracketGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e0e0e0"/>
+      <stop offset="100%" stop-color="#8c8c8c"/>
+    </linearGradient>
+    <linearGradient id="pcieGold" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fff176"/>
+      <stop offset="100%" stop-color="#f9a825"/>
+    </linearGradient>
+    <linearGradient id="haikuOrange" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffca28"/>
+      <stop offset="100%" stop-color="#ef6c00"/>
+    </linearGradient>
+    <radialGradient id="fanWell" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#424242"/>
+      <stop offset="100%" stop-color="#1c1c1c"/>
+    </radialGradient>
+  </defs>
+
+  <polygon points="10,50 54,28 59,32 16,54" fill="#000000" opacity="0.18"/>
+
+  <!-- Golden PCIe Edge Connector (Flush behind card bottom edge) -->
+  <polygon points="24,44 48,32 48,38 24,50" fill="url(#pcieGold)" stroke="#1a1a1a" stroke-width="1.1" stroke-linejoin="round"/>
+  <g stroke="#b26a00" stroke-width="0.9" stroke-linecap="butt">
+    <line x1="28" y1="43.0" x2="28" y2="47.5"/>
+    <line x1="32" y1="41.0" x2="32" y2="45.5"/>
+    <line x1="36" y1="39.0" x2="36" y2="43.5"/>
+    <line x1="40" y1="37.0" x2="40" y2="41.5"/>
+    <line x1="44" y1="35.0" x2="44" y2="39.5"/>
+  </g>
+
+  <!-- Metal I/O Bracket -->
+  <polygon points="9,24.5 12,26 12,47 9,45.5" fill="url(#bracketGrad)" stroke="#1a1a1a" stroke-width="1.1" stroke-linejoin="round"/>
+  <polygon points="12,26 18,29 18,48 12,45" fill="url(#bracketGrad)" stroke="#1a1a1a" stroke-width="1.15" stroke-linejoin="round"/>
+
+  <!-- GPU Shroud Top -->
+  <polygon points="12,26 50,7 56,10 18,29" fill="url(#shroudTop)" stroke="#1a1a1a" stroke-width="1.2" stroke-linejoin="round"/>
+  <line x1="20" y1="25" x2="48" y2="11" stroke="#ff9800" stroke-width="1.8" stroke-linecap="round"/>
+
+  <!-- GPU Shroud Front Face -->
+  <polygon points="18,29 56,10 56,29 18,48" fill="url(#shroudFront)" stroke="#1a1a1a" stroke-width="1.2" stroke-linejoin="round"/>
+
+  <!-- Dual Isometric Cooling Fans (Exact 2:1 affine shear projection) -->
+  <g transform="matrix(0.894 -0.447 0 1 29 33)">
+    <circle cx="0" cy="0" r="6.6" fill="url(#fanWell)" stroke="#1a1a1a" stroke-width="1.05"/>
+    <g stroke="#e0e0e0" stroke-width="1.5" stroke-linecap="round">
+      <line x1="2.2" y1="0" x2="5.7" y2="0"/>
+      <line x1="1.1" y1="1.9" x2="2.85" y2="4.95"/>
+      <line x1="-1.1" y1="1.9" x2="-2.85" y2="4.95"/>
+      <line x1="-2.2" y1="0" x2="-5.7" y2="0"/>
+      <line x1="-1.1" y1="-1.9" x2="-2.85" y2="-4.95"/>
+      <line x1="1.1" y1="-1.9" x2="2.85" y2="-4.95"/>
+    </g>
+    <circle cx="0" cy="0" r="2.2" fill="url(#haikuOrange)" stroke="#1a1a1a" stroke-width="0.9"/>
+  </g>
+  <g transform="matrix(0.894 -0.447 0 1 45 25)">
+    <circle cx="0" cy="0" r="6.6" fill="url(#fanWell)" stroke="#1a1a1a" stroke-width="1.05"/>
+    <g stroke="#e0e0e0" stroke-width="1.5" stroke-linecap="round">
+      <line x1="2.2" y1="0" x2="5.7" y2="0"/>
+      <line x1="1.1" y1="1.9" x2="2.85" y2="4.95"/>
+      <line x1="-1.1" y1="1.9" x2="-2.85" y2="4.95"/>
+      <line x1="-2.2" y1="0" x2="-5.7" y2="0"/>
+      <line x1="-1.1" y1="-1.9" x2="-2.85" y2="-4.95"/>
+      <line x1="1.1" y1="-1.9" x2="2.85" y2="-4.95"/>
+    </g>
+    <circle cx="0" cy="0" r="2.2" fill="url(#haikuOrange)" stroke="#1a1a1a" stroke-width="0.9"/>
+  </g>
+</svg>

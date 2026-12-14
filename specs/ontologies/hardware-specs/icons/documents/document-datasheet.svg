@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="paperGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="65%" stop-color="#f2f2f2"/>
+      <stop offset="100%" stop-color="#d8d8d8"/>
+    </linearGradient>
+    <linearGradient id="foldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e0e0e0"/>
+      <stop offset="100%" stop-color="#b5b5b5"/>
+    </linearGradient>
+    <linearGradient id="haikuHeader" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffca28"/>
+      <stop offset="100%" stop-color="#f57c00"/>
+    </linearGradient>
+    <linearGradient id="badgeChip" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#424242"/>
+      <stop offset="100%" stop-color="#1a1a1a"/>
+    </linearGradient>
+  </defs>
+
+  <polygon points="13,51 45,59 51,54 19,46" fill="#000000" opacity="0.18"/>
+
+  <!-- Document Sheet -->
+  <polygon points="16,6 40,11.5 48,20.5 42,55.5 9,48" fill="url(#paperGrad)" stroke="#1a1a1a" stroke-width="1.3" stroke-linejoin="round"/>
+  <polygon points="40,11.5 38.5,19 48,20.5" fill="url(#foldGrad)" stroke="#1a1a1a" stroke-width="1.15" stroke-linejoin="round"/>
+
+  <!-- Header Bar & Register Lines -->
+  <polygon points="18.5,12.5 35.5,16.4 34.9,19.9 17.9,16.0" fill="url(#haikuHeader)"/>
+  <g stroke="#757575" stroke-width="1.2" stroke-linecap="round">
+    <line x1="17.0" y1="22.0" x2="41.0" y2="27.5"/>
+    <line x1="16.2" y1="27.0" x2="40.0" y2="32.45"/>
+    <line x1="15.3" y1="32.0" x2="33.5" y2="36.2"/>
+    <line x1="14.5" y1="37.0" x2="32.0" y2="41.0"/>
+    <line x1="13.6" y1="42.0" x2="31.0" y2="46.0"/>
+  </g>
+
+  <!-- Mini Hardware Chip Badge -->
+  <g stroke="#f57c00" stroke-width="1.6" stroke-linecap="round">
+    <line x1="35.5" y1="43.5" x2="54.5" y2="43.5"/>
+    <line x1="35.5" y1="47.0" x2="54.5" y2="47.0"/>
+    <line x1="35.5" y1="50.5" x2="54.5" y2="50.5"/>
+    <line x1="41.5" y1="37.5" x2="41.5" y2="56.5"/>
+    <line x1="45.0" y1="37.5" x2="45.0" y2="56.5"/>
+    <line x1="48.5" y1="37.5" x2="48.5" y2="56.5"/>
+  </g>
+  <rect x="38" y="40" width="14" height="14" rx="1.8" fill="url(#badgeChip)" stroke="#1a1a1a" stroke-width="1.2"/>
+  <rect x="41.5" y="43.5" width="7" height="7" rx="0.8" fill="url(#haikuHeader)" stroke="#1a1a1a" stroke-width="0.85"/>
+</svg>
