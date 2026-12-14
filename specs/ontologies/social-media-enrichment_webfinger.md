@@ -23,15 +23,15 @@ This specification defines a `sensei` enricher plugin for resolving Fediverse ha
 
 ```json
 {
-  "subject": "acct:gregor@mastodon.social",
+  "subject": "acct:alice@example.social",
   "aliases": [
-    "https://mastodon.social/@gregor"
+    "https://example.social/@alice"
   ],
   "links": [
     {
       "rel": "self",
       "type": "application/activity+json",
-      "href": "https://mastodon.social/users/gregor"
+      "href": "https://example.social/users/alice"
     }
   ]
 }
@@ -50,14 +50,14 @@ This specification defines a `sensei` enricher plugin for resolving Fediverse ha
     "https://www.w3.org/ns/activitystreams",
     "https://w3id.org/security/v1"
   ],
-  "id": "https://mastodon.social/users/gregor",
+  "id": "https://example.social/users/alice",
   "type": "Person",
-  "preferredUsername": "gregor",
-  "name": "Gregor Rosenauer",
-  "summary": "<p>Building SEN Labs...</p>",
-  "url": "https://mastodon.social/@gregor",
+  "preferredUsername": "alice",
+  "name": "Alice Example",
+  "summary": "<p>Just an example account.</p>",
+  "url": "https://example.social/@alice",
   "icon": {
     "type": "Image",
-    "url": "https://files.mastodon.social/accounts/avatars/..."
+    "url": "https://files.example.social/accounts/avatars/..."
   }
 }
