@@ -4,7 +4,7 @@ Open items for the release candidate of SEN 1.0.
 
 ## Access levels: enforce them everywhere
 
-The levels are meant to block online lookups and, for private things, to hide them from suggestions and links. Beta 12 does neither. The descriptions of the levels (`AccessRight` in `sen-oni/schema/sen-core.yaml`, shown in the Set Access window) were reworded to what beta 12 does (ontology core 49, papers 58). The tool tip of **Restricted** in the export window still says that such things are not looked up elsewhere.
+The levels are meant to block online lookups and, for private things, to hide them from suggestions and links. Beta 12 does neither. The descriptions of the levels (`AccessRight` in `sen-oni/schema/sen-core.yaml`, shown in the Set Access window) were reworded to what beta 12 does (ontology core 49, papers 58). The tool tip of **Restricted** in the export window was reworded for the same reason (`sen_core` 123).
 
 | Aim | Level | Beta 12 |
 | --- | --- | --- |
