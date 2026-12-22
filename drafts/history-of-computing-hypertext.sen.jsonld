@@ -1,0 +1,2216 @@
+{
+  "@context": {
+    "sen": "https://sen-labs.org/ns/sen#",
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "schema": "https://schema.org/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@graph": [
+    {
+      "@id": "sen:dataset",
+      "dcterms:title": [
+        "History of Computing & Hypertext"
+      ]
+    },
+    {
+      "@id": "https://sen-labs.org/ns/ontology/core",
+      "@type": [
+        "owl:Ontology"
+      ],
+      "dcterms:identifier": [
+        "core"
+      ],
+      "owl:versionInfo": [
+        "0.1.0"
+      ],
+      "sen:package": [
+        "sen_ontology_core"
+      ]
+    },
+    {
+      "@id": "https://sen-labs.org/ns/ontology/books",
+      "@type": [
+        "owl:Ontology"
+      ],
+      "dcterms:identifier": [
+        "books"
+      ],
+      "owl:versionInfo": [
+        "0.1.0"
+      ],
+      "sen:package": [
+        "sen_ontology_books"
+      ],
+      "dcterms:requires": [
+        {
+          "@id": "https://sen-labs.org/ns/ontology/core"
+        }
+      ]
+    },
+    {
+      "@id": "https://sen-labs.org/ns/ontology/papers",
+      "@type": [
+        "owl:Ontology"
+      ],
+      "dcterms:identifier": [
+        "papers"
+      ],
+      "owl:versionInfo": [
+        "0.1.0"
+      ],
+      "sen:package": [
+        "sen_ontology_papers"
+      ],
+      "dcterms:requires": [
+        {
+          "@id": "https://sen-labs.org/ns/ontology/core"
+        }
+      ]
+    },
+    {
+      "@id": "https://sen-labs.org/ns/ontology/people",
+      "@type": [
+        "owl:Ontology"
+      ],
+      "dcterms:identifier": [
+        "people"
+      ],
+      "owl:versionInfo": [
+        "0.1.0"
+      ],
+      "sen:package": [
+        "sen_ontology_people"
+      ],
+      "dcterms:requires": [
+        {
+          "@id": "https://sen-labs.org/ns/ontology/core"
+        }
+      ]
+    },
+    {
+      "@id": "https://sen-labs.org/ns/ontology/spatial",
+      "@type": [
+        "owl:Ontology"
+      ],
+      "dcterms:identifier": [
+        "spatial"
+      ],
+      "owl:versionInfo": [
+        "0.1.0"
+      ],
+      "sen:package": [
+        "sen_ontology_spatial"
+      ],
+      "dcterms:requires": [
+        {
+          "@id": "https://sen-labs.org/ns/ontology/core"
+        }
+      ]
+    },
+    {
+      "@id": "urn:sen:0Q8H000000001",
+      "@type": [
+        "https://sen-labs.org/ns/mime/entity/x-vnd.sen-labs.entity.place"
+      ],
+      "sen:mimeType": [
+        "entity/x-vnd.sen-labs.entity.place"
+      ],
+      "sen:fileName": [
+        "Vienna"
+      ],
+      "dc:title": [
+        "Vienna"
+      ],
+      "schema:alternateName": [
+        "Wien"
+      ],
+      "schema:addressLocality": [
+        "Vienna"
+      ],
+      "schema:addressCountry": [
+        "AT"
+      ],
+      "schema:latitude": [
+        {
+          "@value": "48.2082",
+          "@type": "xsd:double"
+        }
+      ],
+      "schema:longitude": [
+        {
+          "@value": "16.3738",
+          "@type": "xsd:double"
+        }
+      ]
+    },
+    {
+      "@id": "urn:sen:0Q8H000000002",
+      "@type": [
+        "https://sen-labs.org/ns/mime/entity/x-vnd.sen-labs.entity.place"
+      ],
+      "sen:mimeType": [
+        "entity/x-vnd.sen-labs.entity.place"
+      ],
+      "sen:fileName": [
+        "Cambridge"
+      ],
+      "dc:title": [
+        "Cambridge"
+      ],
+      "schema:addressLocality": [
+        "Cambridge"
+      ],
+      "schema:addressCountry": [
+        "GB"
+      ],
+      "schema:latitude": [
+        {
+          "@value": "52.205",
+          "@type": "xsd:double"
+        }
+      ],
+      "schema:longitude": [
+        {
+          "@value": "0.122",
+          "@type": "xsd:double"
+        }
+      ]
+    },
+    {
+      "@id": "urn:sen:0Q8H000000003",
+      "@type": [
+        "https://sen-labs.org/ns/mime/entity/x-vnd.sen-labs.entity.place"
+      ],
+      "sen:mimeType": [
+        "entity/x-vnd.sen-labs.entity.place"
+      ],
+      "sen:fileName": [
+        "Brussels"
+      ],
+      "dc:title": [
+        "Brussels"
+      ],
+      "schema:alternateName": [
+        "Brüssel"
+      ],
+      "schema:addressLocality": [
+        "Brussels"
+      ],
+      "schema:addressCountry": [
+        "BE"
+      ],
+      "schema:latitude": [
+        {
+          "@value": "50.85",
+          "@type": "xsd:double"
+        }
+      ],
+      "schema:longitude": [
+        {
+          "@value": "4.352",
+          "@type": "xsd:double"
+        }
+      ]
+    },
+    {
+      "@id": "urn:sen:0Q8H000000004",
+      "@type": [
+        "https://sen-labs.org/ns/mime/entity/x-vnd.sen-labs.entity.place"
+      ],
+      "sen:mimeType": [
+        "entity/x-vnd.sen-labs.entity.place"
+      ],
+      "sen:fileName": [
+        "Cambridge, MA"
+      ],
+      "dc:title": [
+        "Cambridge, MA"
+      ],
+      "schema:addressLocality": [
+        "Cambridge"
+      ],
+      "schema:addressRegion": [
+        "MA"
+      ],
+      "schema:addressCountry": [
+        "US"
+      ],
+      "schema:latitude": [
+        {
+          "@value": "42.36",
+          "@type": "xsd:double"
+        }
+      ],
+      "schema:longitude": [
+        {
+          "@value": "-71.094",
+          "@type": "xsd:double"
+        }
+      ]
+    },
+    {
+      "@id": "urn:sen:0Q8H000000005",
+      "@type": [
+        "https://sen-labs.org/ns/mime/entity/x-vnd.sen-labs.entity.place"
+      ],
+      "sen:mimeType": [
+        "entity/x-vnd.sen-labs.entity.place"
+      ],
+      "sen:fileName": [
+        "Princeton, NJ"
+      ],
+      "dc:title": [
+        "Princeton, NJ"
+      ],
+      "schema:addressLocality": [
+        "Princeton"
+      ],
+      "schema:addressRegion": [
+        "NJ"
+      ],
+      "schema:addressCountry": [
+        "US"
+      ],
+      "schema:latitude": [
+        {
+          "@value": "40.357",
+          "@type": "xsd:double"
+        }
+      ],
+      "schema:longitude": [
+        {
+          "@value": "-74.667",
+          "@type": "xsd:double"
+        }
+      ]
+    },
+    {
+      "@id": "urn:sen:0Q8H000000006",
+      "@type": [
+        "https://sen-labs.org/ns/mime/entity/x-vnd.sen-labs.entity.place"
+      ],
+      "sen:mimeType": [
+        "entity/x-vnd.sen-labs.entity.place"
+      ],
+      "sen:fileName": [
+        "Menlo Park, CA"
+      ],
+      "dc:title": [
+        "Menlo Park, CA"
+      ],
+      "schema:addressLocality": [
+        "Menlo Park"
+      ],
+      "schema:addressRegion": [
+        "CA"
+      ],
+      "schema:addressCountry": [
+        "US"
+      ],
+      "schema:latitude": [
+        {
+          "@value": "37.453",
+          "@type": "xsd:double"
+        }
+      ],
+      "schema:longitude": [
+        {
+          "@value": "-122.182",
+          "@type": "xsd:double"
+        }
+      ]
+    },
+    {
+      "@id": "urn:sen:0Q8H000000007",
+      "@type": [
+        "https://sen-labs.org/ns/mime/classification/x-vnd.sen-labs.entity.topic"
+      ],
+      "sen:mimeType": [
+        "classification/x-vnd.sen-labs.entity.topic"
+      ],
+      "sen:fileName": [
+        "Analytical Engines & Early Computing"
+      ],
+      "dc:title": [
+        "Analytical Engines & Early Computing"
+      ]
+    },
+    {
+      "@id": "urn:sen:0Q8H000000008",
+      "@type": [
+        "https://sen-labs.org/ns/mime/classification/x-vnd.sen-labs.entity.topic"
+      ],
+      "sen:mimeType": [
+        "classification/x-vnd.sen-labs.entity.topic"
+      ],
+      "sen:fileName": [
+        "Mathematical Logic & Computability"
+      ],
+      "dc:title": [
+        "Mathematical Logic & Computability"
+      ]
+    },
+    {
+      "@id": "urn:sen:0Q8H000000009",
+      "@type": [
+        "https://sen-labs.org/ns/mime/classification/x-vnd.sen-labs.entity.topic"
+      ],
+      "sen:mimeType": [
+        "classification/x-vnd.sen-labs.entity.topic"
+      ],
+      "sen:fileName": [
+        "Knowledge Organization & Documentation"
+      ],
+      "dc:title": [
+        "Knowledge Organization & Documentation"
+      ]
+    },
+    {
+      "@id": "urn:sen:0Q8H00000000A",
+      "@type": [
+        "https://sen-labs.org/ns/mime/classification/x-vnd.sen-labs.entity.topic"
+      ],
+      "sen:mimeType": [
+        "classification/x-vnd.sen-labs.entity.topic"
+      ],
+      "sen:fileName": [
+        "Hypertext & Memex"
+      ],
+      "dc:title": [
+        "Hypertext & Memex"
+      ]
+    },
+    {
+      "@id": "urn:sen:0Q8H00000000B",
+      "@type": [
+        "https://sen-labs.org/ns/mime/classification/x-vnd.sen-labs.entity.topic"
+      ],
+      "sen:mimeType": [
+        "classification/x-vnd.sen-labs.entity.topic"
+      ],
+      "sen:fileName": [
+        "Human-Computer Symbiosis"
+      ],
+      "dc:title": [
+        "Human-Computer Symbiosis"
+      ]
+    },
+    {
+      "@id": "urn:sen:0Q8H00000000C",
+      "@type": [
+        "https://sen-labs.org/ns/mime/entity/x-vnd.sen-labs.entity.institution"
+      ],
+      "sen:mimeType": [
+        "entity/x-vnd.sen-labs.entity.institution"
+      ],
+      "sen:fileName": [
+        "University of Cambridge"
+      ],
+      "foaf:name": [
+        "University of Cambridge"
+      ],
+      "schema:alternateName": [
+        "Cambridge University"
+      ],
+      "dc:identifier": [
+        "013meh722"
+      ],
+      "foaf:homepage": [
+        "https://www.cam.ac.uk"
+      ],
+      "schema:addressLocality": [
+        "Cambridge"
+      ],
+      "schema:addressCountry": [
+        "GB"
+      ],
+      "sen:institutionType": [
+        "Education,Funder"
+      ],
+      "sen:worksCount": [
+        {
+          "@value": "516026",
+          "@type": "xsd:integer"
+        }
+      ],
+      "sen:citationCount": [
+        {
+          "@value": "26159164",
+          "@type": "xsd:integer"
+        }
+      ],
+      "schema:sameAs": [
+        "https://ror.org/013meh722, http://en.wikipedia.org/wiki/University_of_Cambridge, https://www.grid.ac/institutes/grid.5335.0"
+      ]
+    },
+    {
+      "@id": "urn:sen:0Q8H00000000D",
+      "@type": [
+        "https://sen-labs.org/ns/mime/entity/x-vnd.sen-labs.entity.institution"
+      ],
+      "sen:mimeType": [
+        "entity/x-vnd.sen-labs.entity.institution"
+      ],
+      "sen:fileName": [
+        "Universität Wien"
+      ],
+      "foaf:name": [
+        "Universität Wien"
+      ],
+      "schema:alternateName": [
+        "University of Vienna"
+      ],
+      "schema:addressLocality": [
+        "Vienna"
+      ],
+      "schema:addressCountry": [
+        "AT"
+      ],
+      "sen:institutionType": [
+        "Education"
+      ]
+    },
+    {
+      "@id": "urn:sen:0Q8H00000000E",
+      "@type": [
+        "https://sen-labs.org/ns/mime/entity/x-vnd.sen-labs.entity.institution"
+      ],
+      "sen:mimeType": [
+        "entity/x-vnd.sen-labs.entity.institution"
+      ],
+      "sen:fileName": [
+        "Mundaneum (Palais Mondial)"
+      ],
+      "foaf:name": [
+        "Mundaneum (Palais Mondial)"
+      ],
+      "schema:addressLocality": [
+        "Brussels"
+      ],
+      "schema:addressCountry": [
+        "BE"
+      ],
+      "dc:description": [
+        "Historisches Dokumentations- und Wissenszentrum, ursprünglich in Brüssel gegründet (heutiges Archiv in Mons)."
+      ],
+      "sen:institutionType": [
+        "Archive"
+      ]
+    },
+    {
+      "@id": "urn:sen:0Q8H00000000F",
+      "@type": [
+        "https://sen-labs.org/ns/mime/entity/x-vnd.sen-labs.entity.institution"
+      ],
+      "sen:mimeType": [
+        "entity/x-vnd.sen-labs.entity.institution"
+      ],
+      "sen:fileName": [
+        "Massachusetts Institute of Technology"
+      ],
+      "foaf:name": [
+        "Massachusetts Institute of Technology"
+      ],
+      "schema:alternateName": [
+        "MIT"
+      ],
+      "schema:addressLocality": [
+        "Cambridge"
+      ],
+      "schema:addressCountry": [
+        "US"
+      ],
+      "sen:institutionType": [
+        "Education"
+      ]
+    },
+    {
+      "@id": "urn:sen:0Q8H00000000G",
+      "@type": [
+        "https://sen-labs.org/ns/mime/entity/x-vnd.sen-labs.entity.institution"
+      ],
+      "sen:mimeType": [
+        "entity/x-vnd.sen-labs.entity.institution"
+      ],
+      "sen:fileName": [
+        "Bolt Beranek and Newman"
+      ],
+      "foaf:name": [
+        "Bolt Beranek and Newman"
+      ],
+      "schema:alternateName": [
+        "BBN"
+      ],
+      "schema:addressLocality": [
+        "Cambridge"
+      ],
+      "schema:addressCountry": [
+        "US"
+      ],
+      "sen:institutionType": [
+        "Company"
+      ]
+    },
+    {
+      "@id": "urn:sen:0Q8H00000000H",
+      "@type": [
+        "https://sen-labs.org/ns/mime/entity/x-vnd.sen-labs.entity.institution"
+      ],
+      "sen:mimeType": [
+        "entity/x-vnd.sen-labs.entity.institution"
+      ],
+      "sen:fileName": [
+        "Carnegie Institution for Science"
+      ],
+      "foaf:name": [
+        "Carnegie Institution for Science"
+      ],
+      "schema:alternateName": [
+        "Carnegie Institution of Washington"
+      ],
+      "schema:addressLocality": [
+        "Washington"
+      ],
+      "schema:addressCountry": [
+        "US"
+      ],
+      "sen:institutionType": [
+        "Nonprofit"
+      ]
+    },
+    {
+      "@id": "urn:sen:0Q8H00000000J",
+      "@type": [
+        "https://sen-labs.org/ns/mime/entity/x-vnd.sen-labs.entity.institution"
+      ],
+      "sen:mimeType": [
+        "entity/x-vnd.sen-labs.entity.institution"
+      ],
+      "sen:fileName": [
+        "Institute for Advanced Study"
+      ],
+      "foaf:name": [
+        "Institute for Advanced Study"
+      ],
+      "schema:alternateName": [
+        "IAS"
+      ],
+      "schema:addressLocality": [
+        "Princeton"
+      ],
+      "schema:addressCountry": [
+        "US"
+      ],
+      "sen:institutionType": [
+        "Nonprofit"
+      ]
+    },
+    {
+      "@id": "urn:sen:0Q8H00000000K",
+      "@type": [
+        "https://sen-labs.org/ns/mime/entity/x-vnd.sen-labs.entity.institution"
+      ],
+      "sen:mimeType": [
+        "entity/x-vnd.sen-labs.entity.institution"
+      ],
+      "sen:fileName": [
+        "SRI International"
+      ],
+      "foaf:name": [
+        "SRI International"
+      ],
+      "schema:alternateName": [
+        "Stanford Research Institute"
+      ],
+      "schema:addressLocality": [
+        "Menlo Park"
+      ],
+      "schema:addressCountry": [
+        "US"
+      ],
+      "sen:institutionType": [
+        "Nonprofit"
+      ]
+    },
+    {
+      "@id": "urn:sen:0Q8H00000000M",
+      "@type": [
+        "https://sen-labs.org/ns/mime/entity/x-vnd.sen-labs.entity.person"
+      ],
+      "sen:mimeType": [
+        "entity/x-vnd.sen-labs.entity.person"
+      ],
+      "sen:fileName": [
+        "Ada Lovelace"
+      ],
+      "foaf:name": [
+        "Ada Lovelace"
+      ],
+      "foaf:givenName": [
+        "Ada"
+      ],
+      "foaf:familyName": [
+        "Lovelace"
+      ],
+      "schema:birthDate": [
+        {
+          "@value": "1815-12-10T00:00:00Z",
+          "@type": "xsd:dateTime"
+        }
+      ],
+      "dc:description": [
+        "Englische Mathematikerin; verfasste 1843 die Notes zur Analytical Engine mit dem ersten veröffentlichten Maschinenalgorithmus. (Full name: Augusta Ada King, Countess of Lovelace; Died: 1852-11-27; Nationality: GB)"
+      ]
+    },
+    {
+      "@id": "urn:sen:0Q8H00000000N",
+      "@type": [
+        "https://sen-labs.org/ns/mime/entity/x-vnd.sen-labs.entity.person"
+      ],
+      "sen:mimeType": [
+        "entity/x-vnd.sen-labs.entity.person"
+      ],
+      "sen:fileName": [
+        "Charles Babbage"
+      ],
+      "foaf:name": [
+        "Charles Babbage"
+      ],
+      "foaf:givenName": [
+        "Charles"
+      ],
+      "foaf:familyName": [
+        "Babbage"
+      ],
+      "schema:birthDate": [
+        {
+          "@value": "1791-12-26T00:00:00Z",
+          "@type": "xsd:dateTime"
+        }
+      ],
+      "dc:description": [
+        "Englischer Mathematiker und Erfinder; entwarf die Difference Engine und die Analytical Engine. (Died: 1871-10-18; Nationality: GB)"
+      ]
+    },
+    {
+      "@id": "urn:sen:0Q8H00000000P",
+      "@type": [
+        "https://sen-labs.org/ns/mime/entity/x-vnd.sen-labs.entity.person"
+      ],
+      "sen:mimeType": [
+        "entity/x-vnd.sen-labs.entity.person"
+      ],
+      "sen:fileName": [
+        "Paul Otlet"
+      ],
+      "foaf:name": [
+        "Paul Otlet"
+      ],
+      "foaf:givenName": [
+        "Paul"
+      ],
+      "foaf:familyName": [
+        "Otlet"
+      ],
+      "schema:birthDate": [
+        {
+          "@value": "1868-08-23T00:00:00Z",
+          "@type": "xsd:dateTime"
+        }
+      ],
+      "dc:description": [
+        "Belgischer Pionier der Dokumentationswissenschaft, Mitbegründer der Universellen Dezimalklassifikation (UDC) und des Mundaneums. (Died: 1944-12-10; Nationality: BE)"
+      ]
+    },
+    {
+      "@id": "urn:sen:0Q8H00000000Q",
+      "@type": [
+        "https://sen-labs.org/ns/mime/entity/x-vnd.sen-labs.entity.person"
+      ],
+      "sen:mimeType": [
+        "entity/x-vnd.sen-labs.entity.person"
+      ],
+      "sen:fileName": [
+        "Kurt Gödel"
+      ],
+      "foaf:name": [
+        "Kurt Gödel"
+      ],
+      "foaf:givenName": [
+        "Kurt"
+      ],
+      "foaf:familyName": [
+        "Gödel"
+      ],
+      "schema:birthDate": [
+        {
+          "@value": "1906-04-28T00:00:00Z",
+          "@type": "xsd:dateTime"
+        }
+      ],
+      "dc:description": [
+        "Österreichisch-US-amerikanischer Logiker und Mathematiker; bekannt für die Unvollständigkeitssätze (1931). (Died: 1978-01-14; Nationality: AT, US)"
+      ]
+    },
+    {
+      "@id": "urn:sen:0Q8H00000000R",
+      "@type": [
+        "https://sen-labs.org/ns/mime/entity/x-vnd.sen-labs.entity.person"
+      ],
+      "sen:mimeType": [
+        "entity/x-vnd.sen-labs.entity.person"
+      ],
+      "sen:fileName": [
+        "Vannevar Bush"
+      ],
+      "foaf:name": [
+        "Vannevar Bush"
+      ],
+      "foaf:givenName": [
+        "Vannevar"
+      ],
+      "foaf:familyName": [
+        "Bush"
+      ],
+      "schema:birthDate": [
+        {
+          "@value": "1890-03-11T00:00:00Z",
+          "@type": "xsd:dateTime"
+        }
+      ],
+      "dc:description": [
+        "US-amerikanischer Ingenieur und Wissenschaftsmanager; beschrieb 1945 in As We May Think das Memex-Konzept assoziativer Verknüpfungen. (Died: 1974-06-28; Nationality: US)"
+      ]
+    },
+    {
+      "@id": "urn:sen:0Q8H00000000S",
+      "@type": [
+        "https://sen-labs.org/ns/mime/entity/x-vnd.sen-labs.entity.person"
+      ],
+      "sen:mimeType": [
+        "entity/x-vnd.sen-labs.entity.person"
+      ],
+      "sen:fileName": [
+        "J. C. R. Licklider"
+      ],
+      "foaf:name": [
+        "J. C. R. Licklider"
+      ],
+      "foaf:givenName": [
+        "Joseph Carl Robnett"
+      ],
+      "foaf:familyName": [
+        "Licklider"
+      ],
+      "schema:birthDate": [
+        {
+          "@value": "1915-03-11T00:00:00Z",
+          "@type": "xsd:dateTime"
+        }
+      ],
+      "dc:description": [
+        "US-amerikanischer Psychologe und Informatikpionier; prägte mit Man-Computer Symbiosis (1960) die Idee interaktiver Computernutzung. (Full name: Joseph Carl Robnett Licklider; Died: 1990-06-26; Nationality: US)"
+      ]
+    },
+    {
+      "@id": "urn:sen:0Q8H00000000T",
+      "@type": [
+        "https://sen-labs.org/ns/mime/entity/x-vnd.sen-labs.entity.person"
+      ],
+      "sen:mimeType": [
+        "entity/x-vnd.sen-labs.entity.person"
+      ],
+      "sen:fileName": [
+        "Douglas C. Engelbart"
+      ],
+      "foaf:name": [
+        "Douglas C. Engelbart"
+      ],
+      "foaf:givenName": [
+        "Douglas"
+      ],
+      "foaf:familyName": [
+        "Engelbart"
+      ],
+      "schema:birthDate": [
+        {
+          "@value": "1925-01-30T00:00:00Z",
+          "@type": "xsd:dateTime"
+        }
+      ],
+      "dc:description": [
+        "US-amerikanischer Ingenieur; leitete das Augmentation Research Center am SRI (NLS, Hypertext, Maus, The Mother of All Demos 1968). (Died: 2013-07-02; Nationality: US)"
+      ]
+    },
+    {
+      "@id": "urn:sen:0Q8H00000000V",
+      "@type": [
+        "https://sen-labs.org/ns/mime/entity/x-vnd.sen-labs.entity.reference"
+      ],
+      "sen:mimeType": [
+        "entity/x-vnd.sen-labs.entity.reference"
+      ],
+      "sen:fileName": [
+        "Notes upon the Memoir by L. F. Menabrea on the Analytical Engine"
+      ],
+      "dc:title": [
+        "Notes upon the Memoir by L. F. Menabrea on the Analytical Engine"
+      ],
+      "dc:creator": [
+        "Ada Lovelace"
+      ],
+      "dc:date": [
+        {
+          "@value": "1843-01-01T00:00:00Z",
+          "@type": "xsd:dateTime"
+        }
+      ],
+      "dcterms:isPartOf": [
+        "Scientific Memoirs, 3, pp. 666-731"
+      ],
+      "dc:type": [
+        "article"
+      ],
+      "dc:language": [
+        "en"
+      ]
+    },
+    {
+      "@id": "urn:sen:0Q8H00000000W",
+      "@type": [
+        "https://sen-labs.org/ns/mime/entity/x-vnd.sen-labs.entity.reference"
+      ],
+      "sen:mimeType": [
+        "entity/x-vnd.sen-labs.entity.reference"
+      ],
+      "sen:fileName": [
+        "Über formal unentscheidbare Sätze der Principia Mathematica und verwandter Systeme I"
+      ],
+      "dc:title": [
+        "Über formal unentscheidbare Sätze der Principia Mathematica und verwandter Systeme I"
+      ],
+      "dc:creator": [
+        "Kurt Gödel"
+      ],
+      "dc:date": [
+        {
+          "@value": "1931-01-01T00:00:00Z",
+          "@type": "xsd:dateTime"
+        }
+      ],
+      "dcterms:isPartOf": [
+        "Monatshefte für Mathematik und Physik, 38, pp. 173-198"
+      ],
+      "dc:type": [
+        "article"
+      ],
+      "dc:language": [
+        "de"
+      ]
+    },
+    {
+      "@id": "urn:sen:0Q8H00000000X",
+      "@type": [
+        "https://sen-labs.org/ns/mime/entity/x-vnd.sen-labs.entity.book"
+      ],
+      "sen:mimeType": [
+        "entity/x-vnd.sen-labs.entity.book"
+      ],
+      "sen:fileName": [
+        "Traité de documentation - le livre sur le livre, théorie et pratique"
+      ],
+      "dc:title": [
+        "Traité de documentation : le livre sur le livre, théorie et pratique"
+      ],
+      "dc:creator": [
+        "Paul Otlet"
+      ],
+      "dc:date": [
+        {
+          "@value": "1934-01-01T00:00:00Z",
+          "@type": "xsd:dateTime"
+        }
+      ],
+      "dc:language": [
+        "fr"
+      ]
+    },
+    {
+      "@id": "urn:sen:0Q8H00000000Y",
+      "@type": [
+        "https://sen-labs.org/ns/mime/entity/x-vnd.sen-labs.entity.reference"
+      ],
+      "sen:mimeType": [
+        "entity/x-vnd.sen-labs.entity.reference"
+      ],
+      "sen:fileName": [
+        "As We May Think"
+      ],
+      "dc:title": [
+        "As We May Think"
+      ],
+      "dc:creator": [
+        "Vannevar Bush"
+      ],
+      "dc:date": [
+        {
+          "@value": "1945-07-01T00:00:00Z",
+          "@type": "xsd:dateTime"
+        }
+      ],
+      "dcterms:isPartOf": [
+        "The Atlantic Monthly, 176(1), pp. 101-108"
+      ],
+      "dc:type": [
+        "article"
+      ],
+      "dc:language": [
+        "en"
+      ]
+    },
+    {
+      "@id": "urn:sen:0Q8H00000000Z",
+      "@type": [
+        "https://sen-labs.org/ns/mime/entity/x-vnd.sen-labs.entity.reference"
+      ],
+      "sen:mimeType": [
+        "entity/x-vnd.sen-labs.entity.reference"
+      ],
+      "sen:fileName": [
+        "Man-Computer Symbiosis"
+      ],
+      "dc:title": [
+        "Man-Computer Symbiosis"
+      ],
+      "dc:creator": [
+        "J. C. R. Licklider"
+      ],
+      "dc:date": [
+        {
+          "@value": "1960-03-01T00:00:00Z",
+          "@type": "xsd:dateTime"
+        }
+      ],
+      "dcterms:isPartOf": [
+        "IRE Transactions on Human Factors in Electronics, HFE-1, pp. 4-11"
+      ],
+      "dc:type": [
+        "article"
+      ],
+      "dc:language": [
+        "en"
+      ]
+    },
+    {
+      "@id": "urn:sen:0Q8H000000010",
+      "@type": [
+        "https://sen-labs.org/ns/mime/entity/x-vnd.sen-labs.entity.reference"
+      ],
+      "sen:mimeType": [
+        "entity/x-vnd.sen-labs.entity.reference"
+      ],
+      "sen:fileName": [
+        "Augmenting Human Intellect - A Conceptual Framework"
+      ],
+      "dc:title": [
+        "Augmenting Human Intellect: A Conceptual Framework"
+      ],
+      "dc:creator": [
+        "Douglas C. Engelbart"
+      ],
+      "dc:date": [
+        {
+          "@value": "1962-10-01T00:00:00Z",
+          "@type": "xsd:dateTime"
+        }
+      ],
+      "dc:identifier": [
+        "AFOSR-3223"
+      ],
+      "dc:type": [
+        "article"
+      ],
+      "dc:language": [
+        "en"
+      ]
+    },
+    {
+      "@id": "urn:sen:rel:0Q8H00000000C:x-vnd.sen-labs.relation.institution.research-focus:0Q8H000000007",
+      "@type": [
+        "sen:Relation"
+      ],
+      "sen:relationType": [
+        "relation/x-vnd.sen-labs.relation.institution.research-focus"
+      ],
+      "sen:source": [
+        {
+          "@id": "urn:sen:0Q8H00000000C"
+        }
+      ],
+      "sen:target": [
+        {
+          "@id": "urn:sen:0Q8H000000007"
+        }
+      ]
+    },
+    {
+      "@id": "urn:sen:rel:0Q8H00000000C:x-vnd.sen-labs.relation.spatial.located-near:0Q8H000000002",
+      "@type": [
+        "sen:Relation"
+      ],
+      "sen:relationType": [
+        "relation/x-vnd.sen-labs.relation.spatial.located-near"
+      ],
+      "sen:source": [
+        {
+          "@id": "urn:sen:0Q8H00000000C"
+        }
+      ],
+      "sen:target": [
+        {
+          "@id": "urn:sen:0Q8H000000002"
+        }
+      ]
+    },
+    {
+      "@id": "urn:sen:rel:0Q8H00000000D:x-vnd.sen-labs.relation.institution.research-focus:0Q8H000000008",
+      "@type": [
+        "sen:Relation"
+      ],
+      "sen:relationType": [
+        "relation/x-vnd.sen-labs.relation.institution.research-focus"
+      ],
+      "sen:source": [
+        {
+          "@id": "urn:sen:0Q8H00000000D"
+        }
+      ],
+      "sen:target": [
+        {
+          "@id": "urn:sen:0Q8H000000008"
+        }
+      ]
+    },
+    {
+      "@id": "urn:sen:rel:0Q8H00000000D:x-vnd.sen-labs.relation.spatial.located-near:0Q8H000000001",
+      "@type": [
+        "sen:Relation"
+      ],
+      "sen:relationType": [
+        "relation/x-vnd.sen-labs.relation.spatial.located-near"
+      ],
+      "sen:source": [
+        {
+          "@id": "urn:sen:0Q8H00000000D"
+        }
+      ],
+      "sen:target": [
+        {
+          "@id": "urn:sen:0Q8H000000001"
+        }
+      ]
+    },
+    {
+      "@id": "urn:sen:rel:0Q8H00000000E:x-vnd.sen-labs.relation.institution.research-focus:0Q8H000000009",
+      "@type": [
+        "sen:Relation"
+      ],
+      "sen:relationType": [
+        "relation/x-vnd.sen-labs.relation.institution.research-focus"
+      ],
+      "sen:source": [
+        {
+          "@id": "urn:sen:0Q8H00000000E"
+        }
+      ],
+      "sen:target": [
+        {
+          "@id": "urn:sen:0Q8H000000009"
+        }
+      ]
+    },
+    {
+      "@id": "urn:sen:rel:0Q8H00000000E:x-vnd.sen-labs.relation.spatial.located-near:0Q8H000000003",
+      "@type": [
+        "sen:Relation"
+      ],
+      "sen:relationType": [
+        "relation/x-vnd.sen-labs.relation.spatial.located-near"
+      ],
+      "sen:source": [
+        {
+          "@id": "urn:sen:0Q8H00000000E"
+        }
+      ],
+      "sen:target": [
+        {
+          "@id": "urn:sen:0Q8H000000003"
+        }
+      ]
+    },
+    {
+      "@id": "urn:sen:rel:0Q8H00000000F:x-vnd.sen-labs.relation.spatial.located-near:0Q8H000000004",
+      "@type": [
+        "sen:Relation"
+      ],
+      "sen:relationType": [
+        "relation/x-vnd.sen-labs.relation.spatial.located-near"
+      ],
+      "sen:source": [
+        {
+          "@id": "urn:sen:0Q8H00000000F"
+        }
+      ],
+      "sen:target": [
+        {
+          "@id": "urn:sen:0Q8H000000004"
+        }
+      ]
+    },
+    {
+      "@id": "urn:sen:rel:0Q8H00000000G:x-vnd.sen-labs.relation.institution.research-focus:0Q8H00000000B",
+      "@type": [
+        "sen:Relation"
+      ],
+      "sen:relationType": [
+        "relation/x-vnd.sen-labs.relation.institution.research-focus"
+      ],
+      "sen:source": [
+        {
+          "@id": "urn:sen:0Q8H00000000G"
+        }
+      ],
+      "sen:target": [
+        {
+          "@id": "urn:sen:0Q8H00000000B"
+        }
+      ]
+    },
+    {
+      "@id": "urn:sen:rel:0Q8H00000000G:x-vnd.sen-labs.relation.spatial.located-near:0Q8H000000004",
+      "@type": [
+        "sen:Relation"
+      ],
+      "sen:relationType": [
+        "relation/x-vnd.sen-labs.relation.spatial.located-near"
+      ],
+      "sen:source": [
+        {
+          "@id": "urn:sen:0Q8H00000000G"
+        }
+      ],
+      "sen:target": [
+        {
+          "@id": "urn:sen:0Q8H000000004"
+        }
+      ]
+    },
+    {
+      "@id": "urn:sen:rel:0Q8H00000000J:x-vnd.sen-labs.relation.institution.research-focus:0Q8H000000008",
+      "@type": [
+        "sen:Relation"
+      ],
+      "sen:relationType": [
+        "relation/x-vnd.sen-labs.relation.institution.research-focus"
+      ],
+      "sen:source": [
+        {
+          "@id": "urn:sen:0Q8H00000000J"
+        }
+      ],
+      "sen:target": [
+        {
+          "@id": "urn:sen:0Q8H000000008"
+        }
+      ]
+    },
+    {
+      "@id": "urn:sen:rel:0Q8H00000000J:x-vnd.sen-labs.relation.spatial.located-near:0Q8H000000005",
+      "@type": [
+        "sen:Relation"
+      ],
+      "sen:relationType": [
+        "relation/x-vnd.sen-labs.relation.spatial.located-near"
+      ],
+      "sen:source": [
+        {
+          "@id": "urn:sen:0Q8H00000000J"
+        }
+      ],
+      "sen:target": [
+        {
+          "@id": "urn:sen:0Q8H000000005"
+        }
+      ]
+    },
+    {
+      "@id": "urn:sen:rel:0Q8H00000000K:x-vnd.sen-labs.relation.institution.research-focus:0Q8H00000000A",
+      "@type": [
+        "sen:Relation"
+      ],
+      "sen:relationType": [
+        "relation/x-vnd.sen-labs.relation.institution.research-focus"
+      ],
+      "sen:source": [
+        {
+          "@id": "urn:sen:0Q8H00000000K"
+        }
+      ],
+      "sen:target": [
+        {
+          "@id": "urn:sen:0Q8H00000000A"
+        }
+      ]
+    },
+    {
+      "@id": "urn:sen:rel:0Q8H00000000K:x-vnd.sen-labs.relation.institution.research-focus:0Q8H00000000B",
+      "@type": [
+        "sen:Relation"
+      ],
+      "sen:relationType": [
+        "relation/x-vnd.sen-labs.relation.institution.research-focus"
+      ],
+      "sen:source": [
+        {
+          "@id": "urn:sen:0Q8H00000000K"
+        }
+      ],
+      "sen:target": [
+        {
+          "@id": "urn:sen:0Q8H00000000B"
+        }
+      ]
+    },
+    {
+      "@id": "urn:sen:rel:0Q8H00000000K:x-vnd.sen-labs.relation.spatial.located-near:0Q8H000000006",
+      "@type": [
+        "sen:Relation"
+      ],
+      "sen:relationType": [
+        "relation/x-vnd.sen-labs.relation.spatial.located-near"
+      ],
+      "sen:source": [
+        {
+          "@id": "urn:sen:0Q8H00000000K"
+        }
+      ],
+      "sen:target": [
+        {
+          "@id": "urn:sen:0Q8H000000006"
+        }
+      ]
+    },
+    {
+      "@id": "urn:sen:rel:0Q8H00000000M:x-vnd.sen-labs.relation.association:0Q8H000000007",
+      "@type": [
+        "sen:Relation"
+      ],
+      "sen:relationType": [
+        "relation/x-vnd.sen-labs.relation.association"
+      ],
+      "sen:source": [
+        {
+          "@id": "urn:sen:0Q8H00000000M"
+        }
+      ],
+      "sen:target": [
+        {
+          "@id": "urn:sen:0Q8H000000007"
+        }
+      ]
+    },
+    {
+      "@id": "urn:sen:rel:0Q8H00000000M:x-vnd.sen-labs.relation.authorship:0Q8H00000000V",
+      "@type": [
+        "sen:Relation"
+      ],
+      "sen:relationType": [
+        "relation/x-vnd.sen-labs.relation.authorship"
+      ],
+      "sen:source": [
+        {
+          "@id": "urn:sen:0Q8H00000000M"
+        }
+      ],
+      "sen:target": [
+        {
+          "@id": "urn:sen:0Q8H00000000V"
+        }
+      ]
+    },
+    {
+      "@id": "urn:sen:rel:0Q8H00000000N:x-vnd.sen-labs.relation.association:0Q8H000000007",
+      "@type": [
+        "sen:Relation"
+      ],
+      "sen:relationType": [
+        "relation/x-vnd.sen-labs.relation.association"
+      ],
+      "sen:source": [
+        {
+          "@id": "urn:sen:0Q8H00000000N"
+        }
+      ],
+      "sen:target": [
+        {
+          "@id": "urn:sen:0Q8H000000007"
+        }
+      ]
+    },
+    {
+      "@id": "urn:sen:rel:0Q8H00000000N:x-vnd.sen-labs.relation.person.affiliation:0Q8H00000000C",
+      "@type": [
+        "sen:Relation"
+      ],
+      "sen:relationType": [
+        "relation/x-vnd.sen-labs.relation.person.affiliation"
+      ],
+      "sen:source": [
+        {
+          "@id": "urn:sen:0Q8H00000000N"
+        }
+      ],
+      "sen:target": [
+        {
+          "@id": "urn:sen:0Q8H00000000C"
+        }
+      ],
+      "sen:REL:Role": [
+        "Lucasian Professor of Mathematics"
+      ],
+      "sen:REL:since": [
+        {
+          "@value": "1828-01-01T00:00:00Z",
+          "@type": "xsd:dateTime"
+        }
+      ],
+      "sen:REL:until": [
+        {
+          "@value": "1839-01-01T00:00:00Z",
+          "@type": "xsd:dateTime"
+        }
+      ]
+    },
+    {
+      "@id": "urn:sen:rel:0Q8H00000000P:x-vnd.sen-labs.relation.association:0Q8H000000009",
+      "@type": [
+        "sen:Relation"
+      ],
+      "sen:relationType": [
+        "relation/x-vnd.sen-labs.relation.association"
+      ],
+      "sen:source": [
+        {
+          "@id": "urn:sen:0Q8H00000000P"
+        }
+      ],
+      "sen:target": [
+        {
+          "@id": "urn:sen:0Q8H000000009"
+        }
+      ]
+    },
+    {
+      "@id": "urn:sen:rel:0Q8H00000000P:x-vnd.sen-labs.relation.authorship:0Q8H00000000X",
+      "@type": [
+        "sen:Relation"
+      ],
+      "sen:relationType": [
+        "relation/x-vnd.sen-labs.relation.authorship"
+      ],
+      "sen:source": [
+        {
+          "@id": "urn:sen:0Q8H00000000P"
+        }
+      ],
+      "sen:target": [
+        {
+          "@id": "urn:sen:0Q8H00000000X"
+        }
+      ]
+    },
+    {
+      "@id": "urn:sen:rel:0Q8H00000000P:x-vnd.sen-labs.relation.person.affiliation:0Q8H00000000E",
+      "@type": [
+        "sen:Relation"
+      ],
+      "sen:relationType": [
+        "relation/x-vnd.sen-labs.relation.person.affiliation"
+      ],
+      "sen:source": [
+        {
+          "@id": "urn:sen:0Q8H00000000P"
+        }
+      ],
+      "sen:target": [
+        {
+          "@id": "urn:sen:0Q8H00000000E"
+        }
+      ],
+      "sen:REL:Role": [
+        "Co-founder & Director"
+      ],
+      "sen:REL:since": [
+        {
+          "@value": "1910-01-01T00:00:00Z",
+          "@type": "xsd:dateTime"
+        }
+      ],
+      "sen:REL:until": [
+        {
+          "@value": "1944-01-01T00:00:00Z",
+          "@type": "xsd:dateTime"
+        }
+      ]
+    },
+    {
+      "@id": "urn:sen:rel:0Q8H00000000Q:x-vnd.sen-labs.relation.association:0Q8H000000008",
+      "@type": [
+        "sen:Relation"
+      ],
+      "sen:relationType": [
+        "relation/x-vnd.sen-labs.relation.association"
+      ],
+      "sen:source": [
+        {
+          "@id": "urn:sen:0Q8H00000000Q"
+        }
+      ],
+      "sen:target": [
+        {
+          "@id": "urn:sen:0Q8H000000008"
+        }
+      ]
+    },
+    {
+      "@id": "urn:sen:rel:0Q8H00000000Q:x-vnd.sen-labs.relation.authorship:0Q8H00000000W",
+      "@type": [
+        "sen:Relation"
+      ],
+      "sen:relationType": [
+        "relation/x-vnd.sen-labs.relation.authorship"
+      ],
+      "sen:source": [
+        {
+          "@id": "urn:sen:0Q8H00000000Q"
+        }
+      ],
+      "sen:target": [
+        {
+          "@id": "urn:sen:0Q8H00000000W"
+        }
+      ]
+    },
+    {
+      "@id": "urn:sen:rel:0Q8H00000000Q:x-vnd.sen-labs.relation.person.affiliation:0Q8H00000000D",
+      "@type": [
+        "sen:Relation"
+      ],
+      "sen:relationType": [
+        "relation/x-vnd.sen-labs.relation.person.affiliation"
+      ],
+      "sen:source": [
+        {
+          "@id": "urn:sen:0Q8H00000000Q"
+        }
+      ],
+      "sen:target": [
+        {
+          "@id": "urn:sen:0Q8H00000000D"
+        }
+      ],
+      "sen:REL:Role": [
+        "Privatdozent"
+      ],
+      "sen:REL:since": [
+        {
+          "@value": "1933-01-01T00:00:00Z",
+          "@type": "xsd:dateTime"
+        }
+      ],
+      "sen:REL:until": [
+        {
+          "@value": "1938-01-01T00:00:00Z",
+          "@type": "xsd:dateTime"
+        }
+      ]
+    },
+    {
+      "@id": "urn:sen:rel:0Q8H00000000Q:x-vnd.sen-labs.relation.person.affiliation:0Q8H00000000J",
+      "@type": [
+        "sen:Relation"
+      ],
+      "sen:relationType": [
+        "relation/x-vnd.sen-labs.relation.person.affiliation"
+      ],
+      "sen:source": [
+        {
+          "@id": "urn:sen:0Q8H00000000Q"
+        }
+      ],
+      "sen:target": [
+        {
+          "@id": "urn:sen:0Q8H00000000J"
+        }
+      ],
+      "sen:REL:Role": [
+        "Permanent Member / Professor"
+      ],
+      "sen:REL:since": [
+        {
+          "@value": "1940-01-01T00:00:00Z",
+          "@type": "xsd:dateTime"
+        }
+      ],
+      "sen:REL:until": [
+        {
+          "@value": "1976-01-01T00:00:00Z",
+          "@type": "xsd:dateTime"
+        }
+      ]
+    },
+    {
+      "@id": "urn:sen:rel:0Q8H00000000R:x-vnd.sen-labs.relation.association:0Q8H000000009",
+      "@type": [
+        "sen:Relation"
+      ],
+      "sen:relationType": [
+        "relation/x-vnd.sen-labs.relation.association"
+      ],
+      "sen:source": [
+        {
+          "@id": "urn:sen:0Q8H00000000R"
+        }
+      ],
+      "sen:target": [
+        {
+          "@id": "urn:sen:0Q8H000000009"
+        }
+      ]
+    },
+    {
+      "@id": "urn:sen:rel:0Q8H00000000R:x-vnd.sen-labs.relation.association:0Q8H00000000A",
+      "@type": [
+        "sen:Relation"
+      ],
+      "sen:relationType": [
+        "relation/x-vnd.sen-labs.relation.association"
+      ],
+      "sen:source": [
+        {
+          "@id": "urn:sen:0Q8H00000000R"
+        }
+      ],
+      "sen:target": [
+        {
+          "@id": "urn:sen:0Q8H00000000A"
+        }
+      ]
+    },
+    {
+      "@id": "urn:sen:rel:0Q8H00000000R:x-vnd.sen-labs.relation.authorship:0Q8H00000000Y",
+      "@type": [
+        "sen:Relation"
+      ],
+      "sen:relationType": [
+        "relation/x-vnd.sen-labs.relation.authorship"
+      ],
+      "sen:source": [
+        {
+          "@id": "urn:sen:0Q8H00000000R"
+        }
+      ],
+      "sen:target": [
+        {
+          "@id": "urn:sen:0Q8H00000000Y"
+        }
+      ]
+    },
+    {
+      "@id": "urn:sen:rel:0Q8H00000000R:x-vnd.sen-labs.relation.person.affiliation:0Q8H00000000F",
+      "@type": [
+        "sen:Relation"
+      ],
+      "sen:relationType": [
+        "relation/x-vnd.sen-labs.relation.person.affiliation"
+      ],
+      "sen:source": [
+        {
+          "@id": "urn:sen:0Q8H00000000R"
+        }
+      ],
+      "sen:target": [
+        {
+          "@id": "urn:sen:0Q8H00000000F"
+        }
+      ],
+      "sen:REL:Role": [
+        "Professor & Dean of Engineering"
+      ],
+      "sen:REL:since": [
+        {
+          "@value": "1919-01-01T00:00:00Z",
+          "@type": "xsd:dateTime"
+        }
+      ],
+      "sen:REL:until": [
+        {
+          "@value": "1938-01-01T00:00:00Z",
+          "@type": "xsd:dateTime"
+        }
+      ]
+    },
+    {
+      "@id": "urn:sen:rel:0Q8H00000000R:x-vnd.sen-labs.relation.person.affiliation:0Q8H00000000H",
+      "@type": [
+        "sen:Relation"
+      ],
+      "sen:relationType": [
+        "relation/x-vnd.sen-labs.relation.person.affiliation"
+      ],
+      "sen:source": [
+        {
+          "@id": "urn:sen:0Q8H00000000R"
+        }
+      ],
+      "sen:target": [
+        {
+          "@id": "urn:sen:0Q8H00000000H"
+        }
+      ],
+      "sen:REL:Role": [
+        "President"
+      ],
+      "sen:REL:since": [
+        {
+          "@value": "1939-01-01T00:00:00Z",
+          "@type": "xsd:dateTime"
+        }
+      ],
+      "sen:REL:until": [
+        {
+          "@value": "1955-01-01T00:00:00Z",
+          "@type": "xsd:dateTime"
+        }
+      ]
+    },
+    {
+      "@id": "urn:sen:rel:0Q8H00000000S:x-vnd.sen-labs.relation.association:0Q8H00000000B",
+      "@type": [
+        "sen:Relation"
+      ],
+      "sen:relationType": [
+        "relation/x-vnd.sen-labs.relation.association"
+      ],
+      "sen:source": [
+        {
+          "@id": "urn:sen:0Q8H00000000S"
+        }
+      ],
+      "sen:target": [
+        {
+          "@id": "urn:sen:0Q8H00000000B"
+        }
+      ]
+    },
+    {
+      "@id": "urn:sen:rel:0Q8H00000000S:x-vnd.sen-labs.relation.authorship:0Q8H00000000Z",
+      "@type": [
+        "sen:Relation"
+      ],
+      "sen:relationType": [
+        "relation/x-vnd.sen-labs.relation.authorship"
+      ],
+      "sen:source": [
+        {
+          "@id": "urn:sen:0Q8H00000000S"
+        }
+      ],
+      "sen:target": [
+        {
+          "@id": "urn:sen:0Q8H00000000Z"
+        }
+      ]
+    },
+    {
+      "@id": "urn:sen:rel:0Q8H00000000S:x-vnd.sen-labs.relation.person.affiliation:0Q8H00000000F",
+      "@type": [
+        "sen:Relation"
+      ],
+      "sen:relationType": [
+        "relation/x-vnd.sen-labs.relation.person.affiliation"
+      ],
+      "sen:source": [
+        {
+          "@id": "urn:sen:0Q8H00000000S"
+        }
+      ],
+      "sen:target": [
+        {
+          "@id": "urn:sen:0Q8H00000000F"
+        }
+      ],
+      "sen:REL:Role": [
+        "Associate Professor"
+      ],
+      "sen:REL:since": [
+        {
+          "@value": "1950-01-01T00:00:00Z",
+          "@type": "xsd:dateTime"
+        }
+      ],
+      "sen:REL:until": [
+        {
+          "@value": "1957-01-01T00:00:00Z",
+          "@type": "xsd:dateTime"
+        }
+      ]
+    },
+    {
+      "@id": "urn:sen:rel:0Q8H00000000S:x-vnd.sen-labs.relation.person.affiliation:0Q8H00000000G",
+      "@type": [
+        "sen:Relation"
+      ],
+      "sen:relationType": [
+        "relation/x-vnd.sen-labs.relation.person.affiliation"
+      ],
+      "sen:source": [
+        {
+          "@id": "urn:sen:0Q8H00000000S"
+        }
+      ],
+      "sen:target": [
+        {
+          "@id": "urn:sen:0Q8H00000000G"
+        }
+      ],
+      "sen:REL:Role": [
+        "Vice President"
+      ],
+      "sen:REL:since": [
+        {
+          "@value": "1957-01-01T00:00:00Z",
+          "@type": "xsd:dateTime"
+        }
+      ],
+      "sen:REL:until": [
+        {
+          "@value": "1962-01-01T00:00:00Z",
+          "@type": "xsd:dateTime"
+        }
+      ]
+    },
+    {
+      "@id": "urn:sen:rel:0Q8H00000000T:x-vnd.sen-labs.relation.association:0Q8H00000000A",
+      "@type": [
+        "sen:Relation"
+      ],
+      "sen:relationType": [
+        "relation/x-vnd.sen-labs.relation.association"
+      ],
+      "sen:source": [
+        {
+          "@id": "urn:sen:0Q8H00000000T"
+        }
+      ],
+      "sen:target": [
+        {
+          "@id": "urn:sen:0Q8H00000000A"
+        }
+      ]
+    },
+    {
+      "@id": "urn:sen:rel:0Q8H00000000T:x-vnd.sen-labs.relation.association:0Q8H00000000B",
+      "@type": [
+        "sen:Relation"
+      ],
+      "sen:relationType": [
+        "relation/x-vnd.sen-labs.relation.association"
+      ],
+      "sen:source": [
+        {
+          "@id": "urn:sen:0Q8H00000000T"
+        }
+      ],
+      "sen:target": [
+        {
+          "@id": "urn:sen:0Q8H00000000B"
+        }
+      ]
+    },
+    {
+      "@id": "urn:sen:rel:0Q8H00000000T:x-vnd.sen-labs.relation.authorship:0Q8H000000010",
+      "@type": [
+        "sen:Relation"
+      ],
+      "sen:relationType": [
+        "relation/x-vnd.sen-labs.relation.authorship"
+      ],
+      "sen:source": [
+        {
+          "@id": "urn:sen:0Q8H00000000T"
+        }
+      ],
+      "sen:target": [
+        {
+          "@id": "urn:sen:0Q8H000000010"
+        }
+      ]
+    },
+    {
+      "@id": "urn:sen:rel:0Q8H00000000T:x-vnd.sen-labs.relation.person.affiliation:0Q8H00000000K",
+      "@type": [
+        "sen:Relation"
+      ],
+      "sen:relationType": [
+        "relation/x-vnd.sen-labs.relation.person.affiliation"
+      ],
+      "sen:source": [
+        {
+          "@id": "urn:sen:0Q8H00000000T"
+        }
+      ],
+      "sen:target": [
+        {
+          "@id": "urn:sen:0Q8H00000000K"
+        }
+      ],
+      "sen:REL:Role": [
+        "Director"
+      ],
+      "sen:REL:since": [
+        {
+          "@value": "1957-01-01T00:00:00Z",
+          "@type": "xsd:dateTime"
+        }
+      ],
+      "sen:REL:until": [
+        {
+          "@value": "1977-01-01T00:00:00Z",
+          "@type": "xsd:dateTime"
+        }
+      ],
+      "sen:REL:note": [
+        "Augmentation Research Center"
+      ]
+    },
+    {
+      "@id": "urn:sen:rel:0Q8H00000000V:x-vnd.sen-labs.relation.association:0Q8H000000007",
+      "@type": [
+        "sen:Relation"
+      ],
+      "sen:relationType": [
+        "relation/x-vnd.sen-labs.relation.association"
+      ],
+      "sen:source": [
+        {
+          "@id": "urn:sen:0Q8H00000000V"
+        }
+      ],
+      "sen:target": [
+        {
+          "@id": "urn:sen:0Q8H000000007"
+        }
+      ]
+    },
+    {
+      "@id": "urn:sen:rel:0Q8H00000000V:x-vnd.sen-labs.relation.reference:0Q8H00000000N",
+      "@type": [
+        "sen:Relation"
+      ],
+      "sen:relationType": [
+        "relation/x-vnd.sen-labs.relation.reference"
+      ],
+      "sen:source": [
+        {
+          "@id": "urn:sen:0Q8H00000000V"
+        }
+      ],
+      "sen:target": [
+        {
+          "@id": "urn:sen:0Q8H00000000N"
+        }
+      ]
+    },
+    {
+      "@id": "urn:sen:rel:0Q8H00000000W:x-vnd.sen-labs.relation.association:0Q8H000000008",
+      "@type": [
+        "sen:Relation"
+      ],
+      "sen:relationType": [
+        "relation/x-vnd.sen-labs.relation.association"
+      ],
+      "sen:source": [
+        {
+          "@id": "urn:sen:0Q8H00000000W"
+        }
+      ],
+      "sen:target": [
+        {
+          "@id": "urn:sen:0Q8H000000008"
+        }
+      ]
+    },
+    {
+      "@id": "urn:sen:rel:0Q8H00000000W:x-vnd.sen-labs.relation.source-institution:0Q8H00000000D",
+      "@type": [
+        "sen:Relation"
+      ],
+      "sen:relationType": [
+        "relation/x-vnd.sen-labs.relation.source-institution"
+      ],
+      "sen:source": [
+        {
+          "@id": "urn:sen:0Q8H00000000W"
+        }
+      ],
+      "sen:target": [
+        {
+          "@id": "urn:sen:0Q8H00000000D"
+        }
+      ]
+    },
+    {
+      "@id": "urn:sen:rel:0Q8H00000000X:x-vnd.sen-labs.relation.association:0Q8H000000009",
+      "@type": [
+        "sen:Relation"
+      ],
+      "sen:relationType": [
+        "relation/x-vnd.sen-labs.relation.association"
+      ],
+      "sen:source": [
+        {
+          "@id": "urn:sen:0Q8H00000000X"
+        }
+      ],
+      "sen:target": [
+        {
+          "@id": "urn:sen:0Q8H000000009"
+        }
+      ]
+    },
+    {
+      "@id": "urn:sen:rel:0Q8H00000000X:x-vnd.sen-labs.relation.source-institution:0Q8H00000000E",
+      "@type": [
+        "sen:Relation"
+      ],
+      "sen:relationType": [
+        "relation/x-vnd.sen-labs.relation.source-institution"
+      ],
+      "sen:source": [
+        {
+          "@id": "urn:sen:0Q8H00000000X"
+        }
+      ],
+      "sen:target": [
+        {
+          "@id": "urn:sen:0Q8H00000000E"
+        }
+      ]
+    },
+    {
+      "@id": "urn:sen:rel:0Q8H00000000Y:x-vnd.sen-labs.relation.association:0Q8H000000009",
+      "@type": [
+        "sen:Relation"
+      ],
+      "sen:relationType": [
+        "relation/x-vnd.sen-labs.relation.association"
+      ],
+      "sen:source": [
+        {
+          "@id": "urn:sen:0Q8H00000000Y"
+        }
+      ],
+      "sen:target": [
+        {
+          "@id": "urn:sen:0Q8H000000009"
+        }
+      ]
+    },
+    {
+      "@id": "urn:sen:rel:0Q8H00000000Y:x-vnd.sen-labs.relation.association:0Q8H00000000A",
+      "@type": [
+        "sen:Relation"
+      ],
+      "sen:relationType": [
+        "relation/x-vnd.sen-labs.relation.association"
+      ],
+      "sen:source": [
+        {
+          "@id": "urn:sen:0Q8H00000000Y"
+        }
+      ],
+      "sen:target": [
+        {
+          "@id": "urn:sen:0Q8H00000000A"
+        }
+      ]
+    },
+    {
+      "@id": "urn:sen:rel:0Q8H00000000Y:x-vnd.sen-labs.relation.source-institution:0Q8H00000000H",
+      "@type": [
+        "sen:Relation"
+      ],
+      "sen:relationType": [
+        "relation/x-vnd.sen-labs.relation.source-institution"
+      ],
+      "sen:source": [
+        {
+          "@id": "urn:sen:0Q8H00000000Y"
+        }
+      ],
+      "sen:target": [
+        {
+          "@id": "urn:sen:0Q8H00000000H"
+        }
+      ]
+    },
+    {
+      "@id": "urn:sen:rel:0Q8H00000000Z:x-vnd.sen-labs.relation.association:0Q8H00000000B",
+      "@type": [
+        "sen:Relation"
+      ],
+      "sen:relationType": [
+        "relation/x-vnd.sen-labs.relation.association"
+      ],
+      "sen:source": [
+        {
+          "@id": "urn:sen:0Q8H00000000Z"
+        }
+      ],
+      "sen:target": [
+        {
+          "@id": "urn:sen:0Q8H00000000B"
+        }
+      ]
+    },
+    {
+      "@id": "urn:sen:rel:0Q8H00000000Z:x-vnd.sen-labs.relation.source-institution:0Q8H00000000G",
+      "@type": [
+        "sen:Relation"
+      ],
+      "sen:relationType": [
+        "relation/x-vnd.sen-labs.relation.source-institution"
+      ],
+      "sen:source": [
+        {
+          "@id": "urn:sen:0Q8H00000000Z"
+        }
+      ],
+      "sen:target": [
+        {
+          "@id": "urn:sen:0Q8H00000000G"
+        }
+      ]
+    },
+    {
+      "@id": "urn:sen:rel:0Q8H000000010:x-vnd.sen-labs.relation.association:0Q8H00000000A",
+      "@type": [
+        "sen:Relation"
+      ],
+      "sen:relationType": [
+        "relation/x-vnd.sen-labs.relation.association"
+      ],
+      "sen:source": [
+        {
+          "@id": "urn:sen:0Q8H000000010"
+        }
+      ],
+      "sen:target": [
+        {
+          "@id": "urn:sen:0Q8H00000000A"
+        }
+      ]
+    },
+    {
+      "@id": "urn:sen:rel:0Q8H000000010:x-vnd.sen-labs.relation.association:0Q8H00000000B",
+      "@type": [
+        "sen:Relation"
+      ],
+      "sen:relationType": [
+        "relation/x-vnd.sen-labs.relation.association"
+      ],
+      "sen:source": [
+        {
+          "@id": "urn:sen:0Q8H000000010"
+        }
+      ],
+      "sen:target": [
+        {
+          "@id": "urn:sen:0Q8H00000000B"
+        }
+      ]
+    },
+    {
+      "@id": "urn:sen:rel:0Q8H000000010:x-vnd.sen-labs.relation.citation:0Q8H00000000Y",
+      "@type": [
+        "sen:Relation"
+      ],
+      "sen:relationType": [
+        "relation/x-vnd.sen-labs.relation.citation"
+      ],
+      "sen:source": [
+        {
+          "@id": "urn:sen:0Q8H000000010"
+        }
+      ],
+      "sen:target": [
+        {
+          "@id": "urn:sen:0Q8H00000000Y"
+        }
+      ],
+      "sen:REL:Intent": [
+        "cito:extends"
+      ],
+      "sen:REL:Desc": [
+        "Knüpft direkt an Bushs Memex-Konzept aus 'As We May Think' als Ausgangspunkt für NLS und Hypertext an."
+      ]
+    },
+    {
+      "@id": "urn:sen:rel:0Q8H000000010:x-vnd.sen-labs.relation.citation:0Q8H00000000Z",
+      "@type": [
+        "sen:Relation"
+      ],
+      "sen:relationType": [
+        "relation/x-vnd.sen-labs.relation.citation"
+      ],
+      "sen:source": [
+        {
+          "@id": "urn:sen:0Q8H000000010"
+        }
+      ],
+      "sen:target": [
+        {
+          "@id": "urn:sen:0Q8H00000000Z"
+        }
+      ],
+      "sen:REL:Intent": [
+        "cito:cites"
+      ]
+    },
+    {
+      "@id": "urn:sen:rel:0Q8H000000010:x-vnd.sen-labs.relation.source-institution:0Q8H00000000K",
+      "@type": [
+        "sen:Relation"
+      ],
+      "sen:relationType": [
+        "relation/x-vnd.sen-labs.relation.source-institution"
+      ],
+      "sen:source": [
+        {
+          "@id": "urn:sen:0Q8H000000010"
+        }
+      ],
+      "sen:target": [
+        {
+          "@id": "urn:sen:0Q8H00000000K"
+        }
+      ]
+    }
+  ]
+}
