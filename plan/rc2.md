@@ -41,12 +41,15 @@ Then:
 
 ## Contexts bound to a place or a time
 
-- [ ] Ontology: the attributes of a Context, the relation **active during** (`sen-oni`, core and temporal revisions).
-- [ ] The Context form in Shoji; **Settings…** in the Context menu (`sen-core`); Akita opens a context in Shoji.
-- [ ] Switching by time (`sen-core`).
-- [ ] Switching by place with Basho.
+- [x] Ontology: the attributes of a Context, the relation **active during** (`sen-oni`, core 53 and temporal 21).
+- [x] The Context form in Shoji; **Settings…** in the Context menu (`sen-core`); Akita opens a context in Shoji.
+- [x] Switching by time (`sen-core`).
+- [x] Switching by place with Basho.
+
+Built and tested in the VM; on Kiri since 2027-01-02.
 
 ## Testing
 
-- [ ] Test in the VM as listed in the design: done for access levels; open for contexts bound to a place or a time.
+- [x] Test in the VM as listed in the design: done for access levels and for contexts bound to a place or a time.
+- [ ] Still to try for place and time: without Basho installed, without the permission for SEN, a repeating event (the rules have unit tests), **Settings…** from the Deskbar menu itself (the command behind it works), Akita in single-window mode, and whether the computed temporal relations read well at a context.
 - [x] The packages require `haiku >= r1~beta6_hrev60751`: nightlies of about 19 to 24 December 2026 cannot remove an attribute from a folder ([Haiku issues](../../sento/docs/haiku-issues.md), 18).
